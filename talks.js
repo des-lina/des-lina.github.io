@@ -27,7 +27,7 @@
         startDate: '2026-09-24',
         endDate: '2026-09-28',
         eventType: 'Conference',
-        category: ['Attendance'],
+        category: ['Attendance','Compact Course'],
         isTalk: false,
         location: 'Tübingen',
         eventName: 'HGS MathComp Annual Retreat 2026. Mini-courses: "Voice and body language" and "Python best practices".',
