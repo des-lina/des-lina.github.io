@@ -1,5 +1,17 @@
     const events = [
         {
+        startDate: '2026-12-04',
+        endDate: '2026-12-04',
+        eventType: 'Weekly seminar',
+        category: ['Talk'],
+        isTalk: true,
+        location: 'Oxford University',
+        eventName: '<a href="https://www.maths.ox.ac.uk/node/83195">Junior Geometry Seminar</a>',
+        role: 'Speaker',
+        title: ' An introduction to magnetic geodesic flows.',
+        duration: '1h talk'
+        },
+        {
         startDate: '2026-09-28',
         endDate: '2026-09-30',
         eventType: 'Conference',
