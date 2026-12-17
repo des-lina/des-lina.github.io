@@ -6,7 +6,7 @@
         category: ['Talk'],
         isTalk: true,
         location: 'Oxford University',
-        eventName: '<a href="https://www.maths.ox.ac.uk/node/83195">Junior Geometry Seminar</a>',
+        eventName: '<a href="https://www.maths.ox.ac.uk/node/83195">Oxford Junior Geometry Seminar</a>',
         role: 'Speaker',
         title: ' An introduction to magnetic geodesic flows.',
         duration: '1h talk'
